@@ -1,7 +1,7 @@
 [plugin]
 repository = "https://github.com/ottercorp/SimpleTweaksPlugin.git"
-commit = "987a92aac34bb324f9292f18eec11fe80b39cf51"
+commit = "227f8bdcf9d94de02c9f627aaf0133830eafe41c"
 owners = [
     "Caraxi",
 ]
-changelog = "CN 7.5 跨界传送简化界面按原大区分四列，标记当前和原始服务器"
+changelog = "CN 7.5 跨界传送简化界面新增「手气不错」随机选服和底部分隔线"
