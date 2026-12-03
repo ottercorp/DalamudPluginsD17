@@ -99,7 +99,7 @@ jobs:
       id: plogon_run
       working-directory: Plogon/Plogon
       env:
-        GITHUB_TOKEN: ${{ secrets.GH_BOT_PAT }}
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
         EXTENDED_IMAGE_LINK: ${{ secrets.EXTENDED_IMAGE_LINK }}
         PLOGON_SECRETS_PK: ${{ secrets.PLOGON_SECRETS_PK }}
