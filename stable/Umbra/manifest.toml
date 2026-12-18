@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/una-xiv/umbra.git"
-commit = "515a0cda40113cd551b514c5e941c732ab5b73ad"
+commit = "ddab78bb9fad93b466f0d53a55441066995cff32"
 owners = [
     "haroldiedema",
     "alexpado",
