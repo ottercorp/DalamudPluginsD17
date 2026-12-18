@@ -1,0 +1,6 @@
+[plugin]
+repository = "https://github.com/pascalial98-hue/Parallax.git"
+commit = "9fadadae3f11694643f3fef12d56368713f0b9cd"
+owners = ["pascalial98-hue"]
+project_path = "src"
+changelog = "Parallax 1.0 首次提交国服测试频道。第一人称可见身体，越肩可自由观察，支持镜头预设和旧配置迁移。 / Initial CN testing release with visible-body first person, an adjustable shoulder camera, presets and settings migration."
