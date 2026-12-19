@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/ottercorp/SimpleTweaksPlugin.git"
-commit = "497961144dfa6b50016f1167ffe7acebf5bda84f"
+commit = "227f8bdcf9d94de02c9f627aaf0133830eafe41c"
 owners = [
     "Caraxi",
 ]
