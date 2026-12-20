@@ -1,0 +1,6 @@
+[plugin]
+repository = "https://github.com/ErgouHan2012/SlotFX.git"
+commit = "f1ef7171067a2f3a23e9f25e1b7ee8d71f46babd"
+owners = ["ErgouHan2012"]
+project_path = "SlotFX"
+changelog = "首次提交国服测试频道。穿上对应装备或进入指定站姿，即可播放 Penumbra 作品中的动画模型和多层光效。输入 /slotfx 开启。"
