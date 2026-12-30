@@ -1,0 +1,6 @@
+[plugin]
+repository = "https://github.com/paridaecorp/SilverDasher.Dalamud.Distrib.git"
+commit = "c329bedb3e4ef1f2e6a51d4abeb9bcf001e8fb6a"
+owners = ["ClayLivince"]
+project_path = "Plugin"
+changelog = "卫月版首次发布"
